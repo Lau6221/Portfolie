@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tema 3</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Allerta+Stencil&family=Geist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="favicon/site.webmanifest">
+
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo-section">
+                <a href="index.html"><img src="images/logo2.svg" alt="logo"></a>
+                <h1>Mit <br>Portofolie</h1>
+            </div>
+            <nav>
+                <button class="burger" aria-label="Menu">
+                    <span class="line"></span>
+                    <span class="line"></span>
+                    <span class="line"></span>
+                </button>
+
+                <div class="nav-overlay">
+                    <ul class="nav-links">
+                        <li><a href="index.html">Forside</a></li>
+                        <li><a href="web.html">Tema 2</a></li>
+                        <li><a href="uxui.html">Tema 3</a></li>
+                        <li><a href="bgf.html">Tema 4</a></li>
+                        <li><a href="indhold.html">Tema 5</a></li>
+                        <li><a href="om-mig.html">Om Mig</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="card">
+            <h1>Tema 3 - Grundlæggende UX/UI</h1>
+        </section>
+
+        <section class="card">
+            <h2>Forside</h2>
+            <img src="images/tema-3-forside.svg" alt="forside">
+            <p>Dette forløb omhandlede mit Emnesite, hvilket havde mere frie rammer, meget af min egen kreativitet og
+                knofedt blev brugt til at give
+                hjemmesiden sin charme og finish</p>
+        </section>
+
+        <section class="card">
+            <h2>Diskografi</h2>
+            <img src="images/tema-3-diskografi.svg" alt="Diskografi">
+            <p>Da rammerne blev givet fri, fik jeg mulighed for at skabe en unik visuel identitet helt fra bunden. Jeg
+                brugte meget tid
+                på den kreative proces lige fra at vælge den helt rigtige farvepalette til at finde skrifttyper, der
+                matchede emnets
+                stemning. Det var utrolig lærerigt at transformere en løs idé i mit hoved til et konkret, charmerende
+                design, der
+                skiller sig ud fra mængden.</p>
+        </section>
+
+        <section class="card">
+            <h2>Medlemmerne</h2>
+            <img src="images/tema-3-medlemmerne.svg" alt="Medlemmerne">
+            <p>Det var i de små detaljer, at det meste af mit knofedt blev lagt. Jeg arbejdede i dybden med finishen
+                alt fra præcis
+                luft mellem elementerne (padding og margins) til små grafiske elementer og bløde overgange
+                (transitions). At nørkle med
+                disse detaljer lærte mig, at det ofte er den sidste, præcise finish, der løfter en hjemmeside fra at
+                være 'fin' til at
+                have ægte personlighed og professionel charme.</p>
+        </section>
+
+        <section class="card">
+            <a href="https://lau6221.github.io/Emnesite/">
+                Besøg hjemmesiden
+            </a>
+        </section>
+
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-left">
+                <a href="index.html"><img src="images/logo2.svg" alt="logo"></a>
+            </div>
+            <div class="footer-center">
+                <h2>Laurits-Emil Larsen</h2>
+            </div>
+            <div class="footer-right">
+                <a href="https://www.instagram.com/laurits_emil/">Instagram</a>
+                <a href="#" id="phone-trigger">Tlf</a>
+                <a href="#" id="email-trigger">Email</a>
+            </div>
+        </div>
+        <div id="phone-modal" class="contact-modal">
+            <div class="modal-box">
+                <button class="close-modal">&times;</button>
+                <h3>Telefonnummer</h3>
+                <p><a href="tel:+4512345678" class="modal-link">+45 41 10 33 95</a></p>
+            </div>
+        </div>
+
+        <div id="email-modal" class="contact-modal">
+            <div class="modal-box">
+                <button class="close-modal">&times;</button>
+                <h3>E-mailadresse</h3>
+                <p><a href="mailto:dinmail@ek.dk" class="modal-link">lala1005@stud.ek.dk</a></p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const burger = document.querySelector('.burger');
+        const navOverlay = document.querySelector('.nav-overlay');
+
+        burger.addEventListener('click', () => {
+            navOverlay.classList.toggle('open');
+            burger.classList.toggle('active');
+        });
+
+        const navLinks = document.querySelectorAll('.nav-links a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navOverlay.classList.remove('open');
+                burger.classList.remove('active');
+            });
+        });
+        const phoneTrigger = document.getElementById('phone-trigger');
+        const emailTrigger = document.getElementById('email-trigger');
+        const phoneModal = document.getElementById('phone-modal');
+        const emailModal = document.getElementById('email-modal');
+        const closeButtons = document.querySelectorAll('.close-modal');
+
+        phoneTrigger.addEventListener('click', (e) => {
+            e.preventDefault();
+            phoneModal.classList.add('show-modal');
+        });
+
+        emailTrigger.addEventListener('click', (e) => {
+            e.preventDefault();
+            emailModal.classList.add('show-modal');
+        });
+
+        closeButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                phoneModal.classList.remove('show-modal');
+                emailModal.classList.remove('show-modal');
+            });
+        });
+
+        window.addEventListener('click', (e) => {
+            if (e.target === phoneModal) {
+                phoneModal.classList.remove('show-modal');
+            }
+            if (e.target === emailModal) {
+                emailModal.classList.remove('show-modal');
+            }
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tema 2</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Allerta+Stencil&family=Geist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="favicon/site.webmanifest">
+
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo-section">
+                <a href="index.html"><img src="images/logo2.svg" alt="logo"></a>
+                <h1>Mit <br>Portofolie</h1>
+            </div>
+            <nav>
+                <button class="burger" aria-label="Menu">
+                    <span class="line"></span>
+                    <span class="line"></span>
+                    <span class="line"></span>
+                </button>
+
+                <div class="nav-overlay">
+                    <ul class="nav-links">
+                        <li><a href="index.html">Forside</a></li>
+                        <li><a href="web.html">Tema 2</a></li>
+                        <li><a href="uxui.html">Tema 3</a></li>
+                        <li><a href="bgf.html">Tema 4</a></li>
+                        <li><a href="indhold.html">Tema 5</a></li>
+                        <li><a href="om-mig.html">Om Mig</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="card">
+            <h1>Tema 2 - Grundlæggende Web</h1>
+        </section>
+
+        <section class="card">
+            <h2>Forside</h2>
+            <img src="images/tema-2-forside.svg" alt="forside">
+            <p>Mit første projekt handlede om at skulle designe et Mobilsite ud fra en skabelon, jeg lærte blandt andre
+                ting hvordan at man opsætter billeder og tekst, og bytter rundt på deres pladser ved hjælp af
+                grid-systemet</p>
+        </section>
+
+        <section class="card">
+            <h2>Min computer</h2>
+            <img src="images/tema-2-min-computer.svg" alt="min computer">
+            <p>I takt med at mobilsitet tog form, lærte jeg også, hvordan man gør designet responsivt. Ved hjælp af
+                Media Queries i CSS
+                lykkedes det mig at tilpasse layoutet, så det automatisk ændrer sig, alt efter om brugeren sidder med en
+                lille
+                smartphone eller en større skærm. Det lærte mig vigtigheden af 'Mobile First'-tænkning.</p>
+        </section>
+
+        <section class="card">
+            <h2>Operativsystemer</h2>
+            <img src="images/tema-2-operativsystemer.svg" alt="operativsystemer">
+            <p>Et flot design er intet uden god funktionalitet. Jeg arbejdede derfor bevidst med at strukturere en
+                simpel og intuitiv
+                navigationsmenu (som en 'burger-menu'), der gør det let for brugeren at finde rundt. Det gav mig en
+                grundlæggende
+                forståelse for UI/UX-design, og hvordan små visuelle greb kan forbedre brugeroplevelsen markant.</p>
+        </section>
+
+        <section class="card">
+            <h2>Komponenter</h2>
+            <img src="images/tema-2-komponenter.svg" alt="komponenter">
+            <p>For at sikre et professionelt udtryk dykkede jeg ned i visuelt hierarki. Jeg lærte at arbejde med
+                skabelonens faste
+                rammer for typografi og farvevalg, så overskrifter, brødtekst og knapper (Call-to-Action) skaber en rød
+                tråd igennem
+                hele sitet. Det lærte mig, hvordan skriftstørrelser og kontraster styrer, hvad brugeren ser først.</p>
+        </section>
+
+        <section class="card">
+            <h2>Galleri</h2>
+            <img src="images/tema-2-galleri.svg" alt="galleri">
+            <p>Undervejs i processen stødte jeg naturligvis på udfordringer, hvor elementerne ikke ville samarbejde. Her
+                lærte jeg at bruge browserens Developer Tools (Inspicer) til at fejlsøge min CSS og Grid-opsætning.
+                Derudover fik
+                jeg indsigt i at optimere billedstørrelser, så mobilsitet loader hurtigt og effektivt, selv på en
+                langsom
+                mobilforbindelse.</p>
+        </section>
+
+        <section class="card">
+            <a href="https://lau6221.github.io/studiestartsproeve/">
+                Besøg hjemmesiden
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-left">
+                <a href="index.html"><img src="images/logo2.svg" alt="logo"></a>
+            </div>
+            <div class="footer-center">
+                <h2>Laurits-Emil Larsen</h2>
+            </div>
+            <div class="footer-right">
+                <a href="https://www.instagram.com/laurits_emil/">Instagram</a>
+                <a href="#" id="phone-trigger">Tlf</a>
+                <a href="#" id="email-trigger">Email</a>
+            </div>
+        </div>
+        <div id="phone-modal" class="contact-modal">
+            <div class="modal-box">
+                <button class="close-modal">&times;</button>
+                <h3>Telefonnummer</h3>
+                <p><a href="tel:+4512345678" class="modal-link">+45 41 10 33 95</a></p>
+            </div>
+        </div>
+
+        <div id="email-modal" class="contact-modal">
+            <div class="modal-box">
+                <button class="close-modal">&times;</button>
+                <h3>E-mailadresse</h3>
+                <p><a href="mailto:dinmail@ek.dk" class="modal-link">lala1005@stud.ek.dk</a></p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const burger = document.querySelector('.burger');
+        const navOverlay = document.querySelector('.nav-overlay');
+
+        burger.addEventListener('click', () => {
+            navOverlay.classList.toggle('open');
+            burger.classList.toggle('active');
+        });
+
+        const navLinks = document.querySelectorAll('.nav-links a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navOverlay.classList.remove('open');
+                burger.classList.remove('active');
+            });
+        });
+        const phoneTrigger = document.getElementById('phone-trigger');
+        const emailTrigger = document.getElementById('email-trigger');
+        const phoneModal = document.getElementById('phone-modal');
+        const emailModal = document.getElementById('email-modal');
+        const closeButtons = document.querySelectorAll('.close-modal');
+
+        phoneTrigger.addEventListener('click', (e) => {
+            e.preventDefault();
+            phoneModal.classList.add('show-modal');
+        });
+
+        emailTrigger.addEventListener('click', (e) => {
+            e.preventDefault();
+            emailModal.classList.add('show-modal');
+        });
+
+        closeButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                phoneModal.classList.remove('show-modal');
+                emailModal.classList.remove('show-modal');
+            });
+        });
+
+        window.addEventListener('click', (e) => {
+            if (e.target === phoneModal) {
+                phoneModal.classList.remove('show-modal');
+            }
+            if (e.target === emailModal) {
+                emailModal.classList.remove('show-modal');
+            }
+        });
+    </script>
+</body>
+
+</html>
